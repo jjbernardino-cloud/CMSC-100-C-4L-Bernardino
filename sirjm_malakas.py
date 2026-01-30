@@ -24,7 +24,7 @@ def main():
             print("Please schedule a consultation.")
 
 def addNumbers(a,b)
-    if type(a) == int and type(b) == int:
+    if str(a).isnumeric() and str(b).isnumeric():
         return a + b
     else;
         return -1
